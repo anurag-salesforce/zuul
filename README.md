@@ -1,3 +1,6 @@
+> [!NOTE]
+> **This repo has moved to [harness-community/jenkins-migrator-zuul](https://github.com/harness-community/jenkins-migrator-zuul).** The Harness SE Jenkins Migrator Instruqt workshop now uses that copy, so it no longer depends on this one.
+
 [![Snapshot](https://github.com/Netflix/zuul/actions/workflows/snapshot.yml/badge.svg)](https://github.com/Netflix/zuul/actions/workflows/snapshot.yml)
  
 # Zuul 
